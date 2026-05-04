@@ -1,0 +1,17 @@
+# 跑 skill 時產生的暫存
+*.pprof
+*.prof
+*.out
+perf-audit-*/
+report-*.md
+report-*.html
+report-*.pdf
+
+# 編輯器
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Go 編譯產物(skill 內若有 go build)
+ramp_load
