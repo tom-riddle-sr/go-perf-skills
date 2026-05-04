@@ -15,3 +15,5 @@ report-*.pdf
 
 # Go 編譯產物(skill 內若有 go build)
 ramp_load
+__pycache__/
+*.pyc
